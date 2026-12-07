@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DayDay · 玻璃霓虹 · 三端原型</title>
+<style>
+  :root { --bg:#101013; --fg:#f2f2f4; --muted:#8e8e96; --line:#26262c; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,"PingFang SC",sans-serif; }
+  header { padding:36px 44px 4px; }
+  h1 { margin:0; font-size:26px; letter-spacing:-.4px; }
+  header p { margin:8px 0 0; color:var(--muted); font-size:13px; }
+  nav { position:sticky; top:0; z-index:9; display:flex; gap:16px; padding:14px 44px; background:rgba(16,16,19,.94); border-bottom:1px solid var(--line); }
+  nav a { color:var(--muted); text-decoration:none; font-size:13px; }
+  nav a:hover { color:var(--fg); }
+  section { padding:22px 44px 10px; }
+  h2 { font-size:17px; font-weight:600; margin:0 0 12px; }
+  .frame { flex:0 1 auto; background:#000; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .frame img { display:block; width:100%; height:auto; }
+  .frame.web { width:1280px; max-width:100%; }
+  .frame.phone { width:390px; }
+  .frame.tv { width:1920px; max-width:100%; }
+  .row { display:flex; gap:16px; flex-wrap:wrap; align-items:flex-start; }
+  footer { color:var(--muted); font-size:12px; padding:28px 44px 60px; }
+  .cap { margin:8px 0 0; font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>DayDay · 玻璃霓虹</h1>
+  <p>网站 · 手机 App · TV / PC 大屏 —— 同一信息架构：发现 → 详情与选片源 → 播放。页面直接内嵌，无需服务器。</p>
+</header>
+<nav><a href="#web">网站 · 发现</a><a href="#web2">网站 · 详情与播放</a><a href="#web3">网站 · 榜单 / 检索 / 片单</a><a href="#app">手机 App</a><a href="#tv">TV / PC 大屏</a></nav>
+<section id="web"><h2>网站 · 发现</h2>
+  <div class="row"><div class="frame web"><img src="web-home.svg" alt="首页"><p class="cap">首页</p></div></div>
+</section>
+<section id="web2"><h2>网站 · 详情与播放</h2>
+  <div class="row"><div class="frame web"><img src="web-detail.svg" alt="详情 / 选片源"><p class="cap">详情 / 选片源</p></div><div class="frame web"><img src="web-player.svg" alt="播放 / 选集"><p class="cap">播放 / 选集</p></div></div>
+</section>
+<section id="web3"><h2>网站 · 榜单、检索与片单</h2>
+  <div class="row"><div class="frame web"><img src="web-rank.svg" alt="排行榜"><p class="cap">排行榜</p></div><div class="frame web"><img src="web-search.svg" alt="检索"><p class="cap">检索</p></div><div class="frame web"><img src="web-library.svg" alt="片单 / 片源管理"><p class="cap">片单 / 片源管理</p></div></div>
+</section>
+<section id="app"><h2>手机 App</h2>
+  <div class="row"><div class="frame phone"><img src="app-home.svg" alt="首页"><p class="cap">首页</p></div><div class="frame phone"><img src="app-detail.svg" alt="详情 / 选片源"><p class="cap">详情 / 选片源</p></div><div class="frame phone"><img src="app-player.svg" alt="播放"><p class="cap">播放</p></div><div class="frame phone"><img src="app-rank.svg" alt="排行"><p class="cap">排行</p></div><div class="frame phone"><img src="app-search.svg" alt="检索"><p class="cap">检索</p></div><div class="frame phone"><img src="app-mine.svg" alt="我的"><p class="cap">我的</p></div></div>
+</section>
+<section id="tv"><h2>TV / PC 大屏</h2>
+  <div class="row"><div class="frame tv"><img src="tv-home.svg" alt="首页 · 焦点态"><p class="cap">首页 · 焦点态</p></div><div class="frame tv"><img src="tv-detail.svg" alt="详情 / 选集"><p class="cap">详情 / 选集</p></div><div class="frame tv"><img src="tv-player.svg" alt="播放控件"><p class="cap">播放控件</p></div><div class="frame tv"><img src="tv-sources.svg" alt="片源管理"><p class="cap">片源管理</p></div></div>
+</section>
+<footer>单张页面也可以直接双击各自的 .svg 文件查看。重新生成：<code>node _tools/build.js</code> 与 <code>node _tools/pages2.js</code>。</footer>
+</body>
+</html>
