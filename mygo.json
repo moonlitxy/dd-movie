@@ -1,0 +1,10 @@
+{
+  "name": "DayDay",
+  "identifier": "com.moonlitxy.dayday",
+  "version": "0.1.0",
+  "main": "./cmd/dayday",
+  "out": "build",
+  "linux": { "webview": false },
+  "ios": { "minimumSystemVersion": "17.0" },
+  "android": { "minSdk": 26 }
+}

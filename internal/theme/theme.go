@@ -1,0 +1,31 @@
+package theme
+
+import s "github.com/egoist/mygo/style"
+
+var (
+	Bg        = s.Hex("#0A0C22")
+	Sidebar   = s.Hex("#0D102A")
+	Surface   = s.Hex("#141833")
+	Surface2  = s.Hex("#1B2042")
+	Neon      = s.Hex("#C6FF3D")
+	Text1     = s.Hex("#F4F5FA")
+	Text2     = s.Hex("#A9AFCB")
+	Text3     = s.Hex("#6F7594")
+	Edge      = s.Hex("#2A3158")
+	Page      = s.Of(s.Width(s.Fill), s.Height(s.Fill), s.Align(s.Stretch), s.Background(Bg))
+	SidebarS  = s.Of(s.Width(116), s.Height(s.Fill), s.Padding(12), s.Gap(8), s.Background(Sidebar))
+	Content   = s.Of(s.Grow(1), s.Padding(32), s.Gap(20))
+	Card      = s.Of(s.Padding(20), s.Gap(10), s.Radius(22), s.Background(Surface), s.BorderWidth(1), s.BorderColor(Edge))
+	CardSoft  = s.Of(s.Padding(16), s.Gap(8), s.Radius(18), s.Background(Surface2), s.BorderWidth(1), s.BorderColor(Edge))
+	NavIdle   = s.Of(s.Width(s.Fill), s.Padding(12), s.Radius(14), s.TextColor(Text2), s.Background(s.Transparent))
+	NavActive = s.Of(s.Width(s.Fill), s.Padding(12), s.Radius(14), s.TextColor(Neon), s.Background(s.Hex("#202A15")))
+	Title     = s.Of(s.FontSize(32), s.FontWeight(s.Bold), s.TextColor(Text1))
+	Section   = s.Of(s.FontSize(20), s.FontWeight(s.Bold), s.TextColor(Text1))
+	Body      = s.Of(s.FontSize(14), s.TextColor(Text2))
+	Small     = s.Of(s.FontSize(12), s.TextColor(Text3))
+	Score     = s.Of(s.FontSize(14), s.FontWeight(s.Bold), s.TextColor(Neon))
+	Badge     = s.Of(s.Padding(4, 10), s.Radius(999), s.Background(s.Hex("#2A3418")), s.TextColor(Neon), s.FontSize(12), s.AlignSelf(s.Start))
+	Hero      = s.Of(s.Width(s.Fill), s.Height(280), s.Padding(28), s.Gap(12), s.Radius(26), s.Background(s.Hex("#191D3F")), s.BorderWidth(1), s.BorderColor(Edge))
+	Poster    = s.Of(s.Width(156), s.Height(220), s.Radius(16), s.Background(s.Hex("#262D58")))
+	Thumb     = s.Of(s.Width(240), s.Height(135), s.Radius(16), s.Background(s.Hex("#262D58")))
+)

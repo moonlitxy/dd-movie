@@ -2,3 +2,7 @@
 design/
 AGENTS.md
 CLAUDE.md
+/build/
+/.mygo/
+mygo_windows_*.syso
+/dayday-sync
